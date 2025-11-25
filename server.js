@@ -11,7 +11,7 @@ const app = express();
 
 
 const allowedOrigins = [
-  'https://elmundodelatecnologiaf.vercel.app', // Producción
+  'https://web-front-1-1-b2hn.vercel.app/', // Producción
   'http://localhost:5173' // Local
 ];
 
